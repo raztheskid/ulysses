@@ -1,0 +1,86 @@
+{
+    "Aimbot": {
+        "Aimbot": false,
+        "Aimbot Key": 2,
+        "Aiming Type": 0,
+        "Downed Check": false,
+        "FOV": 360.0,
+        "FOV Color": [
+            0.0,
+            0.0,
+            0.0
+        ],
+        "FOV Fill Color": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "Range": 1000.0,
+        "Show FOV": false,
+        "Smoothness": 0.0,
+        "Sticky Aim": false,
+        "Target Bone": 0,
+        "Team Check": false
+    },
+    "ESP": {
+        "3D ESP": false,
+        "3D ESP Color": [
+            0.0,
+            0.0,
+            0.0
+        ],
+        "Box": false,
+        "Box Color": [
+            0.0,
+            0.0,
+            0.0
+        ],
+        "Box Fill Color": [
+            1.0,
+            1.0,
+            1.0,
+            0.20000000298023224
+        ],
+        "Distance": false,
+        "Distance Color": [
+            0.0,
+            0.0,
+            0.0
+        ],
+        "Head Circles": false,
+        "Head Circles Color": [
+            0.0,
+            0.0,
+            0.0
+        ],
+        "Health": true,
+        "Name": false,
+        "Name Color": [
+            0.0,
+            0.0,
+            0.0
+        ],
+        "Remove Borders": false,
+        "Skeleton": true,
+        "Skeleton Color": [
+            0.6245365142822266,
+            0.4614884555339813,
+            0.4614884555339813
+        ],
+        "Team Check": true,
+        "Tracer Thickness": 1.0,
+        "Tracers": true,
+        "Tracers Color": [
+            0.0,
+            0.0,
+            0.0
+        ],
+        "TracersStart": 0
+    },
+    "Misc": {
+        "FOV": 120.0,
+        "JumpPower": 50.0,
+        "Walkspeed": 16.0
+    }
+}
